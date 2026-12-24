@@ -1,5 +1,5 @@
 window.__VIX_DATA__ = {
-  "value": 15.68,
-  "timestamp": "2026-12-23T21:15:01.000Z",
-  "fetchedAt": 1798077256446
+  "value": 14.82,
+  "timestamp": "2026-12-24T18:15:00.000Z",
+  "fetchedAt": 1798143348647
 };
